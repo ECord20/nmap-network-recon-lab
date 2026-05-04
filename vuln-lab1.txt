@@ -1,0 +1,11 @@
+# Nmap 7.99 scan initiated Mon May  4 12:24:20 2026 as: /usr/lib/nmap/nmap --privileged --script vuln -oN vuln-lab1.txt 192.168.56.1
+Nmap scan report for 192.168.56.1
+Host is up (0.00040s latency).
+Not shown: 997 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+902/tcp  open  iss-realsecure
+912/tcp  open  apex-mesh
+5357/tcp open  wsdapi
+MAC Address: 0A:00:27:00:00:07 (Unknown)
+
+# Nmap done at Mon May  4 12:24:44 2026 -- 1 IP address (1 host up) scanned in 23.94 seconds
